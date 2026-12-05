@@ -1,9 +1,9 @@
 # syntax = docker/dockerfile:1.28
 ########################################
-ARG APPVERSION=2.7.3
+ARG APPVERSION=2.7.10
 ########################################
 
-FROM alpine:3.24.3 AS pkg
+FROM alpine:3.24.4 AS pkg
 LABEL org.opencontainers.image.description="OpenVPN" \
       org.opencontainers.image.licenses="MIT"
 
