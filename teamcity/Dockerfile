@@ -1,6 +1,6 @@
 # syntax = docker/dockerfile:1.28
 ########################################
-ARG APPVERSION=2026.2.2
+ARG APPVERSION=2026.3.1
 ########################################
 
 FROM jetbrains/teamcity-server:${APPVERSION} AS pkg
