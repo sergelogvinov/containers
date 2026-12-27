@@ -1,6 +1,6 @@
 # syntax = docker/dockerfile:1.28
 ########################################
-ARG APPVERSION=2.338.2
+ARG APPVERSION=2.339.1
 ########################################
 
 FROM ghcr.io/actions/actions-runner:${APPVERSION} AS actions-runner
