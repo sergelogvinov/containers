@@ -1,9 +1,9 @@
 # syntax = docker/dockerfile:1.28
 ########################################
-ARG APPVERSION=1.0.20250521
+ARG APPVERSION=0.0.20250522
 ########################################
 
-FROM alpine:3.24 AS pkg
+FROM alpine:3.25 AS pkg
 LABEL org.opencontainers.image.description="Wireguard with utils" \
       org.opencontainers.image.licenses="MIT"
 
