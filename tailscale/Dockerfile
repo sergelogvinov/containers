@@ -7,7 +7,7 @@ FROM ghcr.io/tailscale/tailscale:v${APPVERSION} AS tailscale
 
 ########################################
 
-FROM alpine:3.24 AS pkg
+FROM alpine:3.25 AS pkg
 LABEL org.opencontainers.image.description="The easiest, most secure way to use WireGuard and 2FA" \
       org.opencontainers.image.licenses="BSD 3-Clause License" \
       org.opencontainers.image.source="https://github.com/tailscale/tailscale"
@@ -35,7 +35,7 @@ RUN GOOS=linux GOARCH=amd64 go build -ldflags "-w -s -X tailscale.com/version.lo
 
 ########################################
 
-FROM alpine:3.24 AS derp
+FROM alpine:3.25 AS derp
 LABEL org.opencontainers.image.description="The easiest, most secure way to use WireGuard and 2FA" \
       org.opencontainers.image.licenses="BSD 3-Clause License" \
       org.opencontainers.image.source="https://github.com/tailscale/tailscale"
