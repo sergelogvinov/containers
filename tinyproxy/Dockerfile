@@ -1,9 +1,9 @@
 # syntax = docker/dockerfile:1.28
 ########################################
-ARG APPVERSION=1.11.2
+ARG APPVERSION=1.11.3
 ########################################
 
-FROM alpine:3.24 AS pkg
+FROM alpine:3.25 AS pkg
 LABEL org.opencontainers.image.description="Tinyproxy" \
       org.opencontainers.image.licenses="MIT"
 
