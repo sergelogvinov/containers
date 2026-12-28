@@ -1,6 +1,6 @@
 # syntax = docker/dockerfile:1.28
 ########################################
-ARG APPVERSION=1.22.0
+ARG APPVERSION=1.25.2
 ########################################
 
 FROM --platform=$BUILDPLATFORM golang:1.25-trixie AS skopeo
@@ -17,7 +17,7 @@ RUN make bin/skopeo.linux.amd64 bin/skopeo.linux.arm64
 
 ########################################
 
-FROM alpine:3.24 AS pkg
+FROM alpine:3.25 AS pkg
 LABEL org.opencontainers.image.description="Copying an image from and to various storage mechanisms" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.source="https://github.com/containers/skopeo"
